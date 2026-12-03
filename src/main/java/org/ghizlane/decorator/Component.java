@@ -1,4 +1,6 @@
 package org.ghizlane.decorator;
 
-public class Component {
+public interface Component {
+    String getDescription();
+    double getCost();
 }

@@ -11,4 +11,9 @@ public class ObserverImpl1 implements Observer {
 
 
     }
+
+    @Override
+    public void update(int newState) {
+
+    }
 }

@@ -1,9 +1,6 @@
 package org.ghizlane;
 
-import org.ghizlane.observer.ObservableImpl;
-import org.ghizlane.observer.Observer;
-import org.ghizlane.observer.ObserverImpl1;
-import org.ghizlane.observer.ObserverImpl2;
+import org.ghizlane.observer.*;
 
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
@@ -15,6 +12,11 @@ public class Main {
         observable.subscrie(o1);
         observable.subscrie(o2);
         observable.subscrie(new Observer(){
+
+            @Override
+            public void update(Observable o) {
+
+            }
 
             @Override
             public void update(int newState) {
