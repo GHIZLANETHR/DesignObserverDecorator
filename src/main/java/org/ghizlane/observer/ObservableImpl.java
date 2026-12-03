@@ -1,4 +1,4 @@
-package obs;
+package org.ghizlane.observer;
 
 import java.util.ArrayList;
 import java.util.List;

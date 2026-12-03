@@ -1,4 +1,4 @@
-package obs;
+package org.ghizlane.observer;
 
 public interface Observable {
     void subscrie(Observer observer);
